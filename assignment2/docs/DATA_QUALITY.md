@@ -1,6 +1,6 @@
 # Data Quality and Verification
 
-The original JSONL was checked independently before analysis. No record was removed, imputed or relabelled. The findings below apply to that source file, not to an unverified database import.
+
 
 | Check | Source count | Action | Expected count after import |
 | --- | ---: | --- | ---: |
@@ -27,6 +27,6 @@ Filtering to available items for the second business problem is an analytical se
 
 ## Reproducibility
 
-The [Python source check](../queries/check_source.py) produces the [source verification log](../results/source_check_output.txt) and calculates both business answers independently. The [MongoDB script](../queries/run_all.js) performs the corresponding checks and reconciles results on an imported collection. If using `menu_raw` in Compass, change the collection name in the script from `restaurant_menu_items`.
+The [Python source check](../queries/check_source.py) produces the [source verification log](../results/source_check_output.txt) and calculates both business answers independently. The [MongoDB script](../queries/run_all.js) performs the corresponding checks and reconciles results on an imported collection. I
 
-The existing `menu_raw.csv` in the repository was found to be empty during documentation review. The original JSONL, not that placeholder, is the source of the verified counts; use the original authorized dataset and confirm the source licence before publication. MongoDB execution screenshots are separate evidence and must reflect the actual imported data.
+
