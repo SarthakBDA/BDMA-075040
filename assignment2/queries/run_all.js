@@ -1,6 +1,5 @@
 // BDMA Assignment 2 | Roll no. 075040
-// Read-only MongoDB script. Select the database containing the imported JSONL first.
-// Change the collection name below if yours is different.
+
 (() => {
   const menu = db.getCollection("restaurant_menu_items");
   const show = (label, value) => { print("\n" + label); printjson(value); };
