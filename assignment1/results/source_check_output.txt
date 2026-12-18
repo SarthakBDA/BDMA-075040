@@ -1,0 +1,25 @@
+Source verification: PASS
+Players: 12; matches: 6; raw batting: 40; clean: 36; quarantine: 4
+R037 duplicate performance ID
+R038 missing required ID
+R039 invalid batting values
+R040 broken reference
+Half-centuries (performance ID, player, match, runs):
+B016 P007 M003 73
+B007 P007 M002 66
+B032 P005 M006 62
+B019 P004 M004 61
+B028 P010 M005 58
+B014 P002 M003 55
+B001 P001 M001 52
+Dismissed: 24
+Not out: 12
+Team totals (runs, balls, sampled innings):
+Royals 315 218 9
+Falcons 304 212 9
+Titans 294 205 9
+Warriors 283 200 9
+Top three players (runs, balls, innings, strike rate):
+P007 Player 07 188 121 3 155.37
+P004 Player 04 147 100 3 147.0
+P010 Player 10 132 92 3 143.48

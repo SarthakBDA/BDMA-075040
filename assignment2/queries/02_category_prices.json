@@ -1,0 +1,45 @@
+[
+  {
+    "$match": {
+      "is_available": true
+    }
+  },
+  {
+    "$group": {
+      "_id": "$category",
+      "available_listings": {
+        "$sum": 1
+      },
+      "average_raw": {
+        "$avg": "$price"
+      },
+      "minimum_price": {
+        "$min": "$price"
+      },
+      "maximum_price": {
+        "$max": "$price"
+      }
+    }
+  },
+  {
+    "$sort": {
+      "average_raw": -1,
+      "_id": 1
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "category": "$_id",
+      "available_listings": 1,
+      "average_price": {
+        "$round": [
+          "$average_raw",
+          2
+        ]
+      },
+      "minimum_price": 1,
+      "maximum_price": 1
+    }
+  }
+]

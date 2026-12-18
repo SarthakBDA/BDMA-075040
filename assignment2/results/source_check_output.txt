@@ -1,0 +1,18 @@
+SHA256: 2c2b0a7b372c5c29cbb927fcc7f8260343aa9df647e8c1c385418e192688474e
+Listings: 7344; restaurants: 306; available: 6890; unavailable: 454; rate: 6.18%
+Missing/null: 0; invalid types: 0; duplicate IDs: 0; duplicate pairs: 0; non-positive prices: 0
+Distinct names: 26; varying categories: 17; varying vegetarian flags: 26
+Menu range: 17 26
+Problem 1: restaurant,total,unavailable,rate_percent
+REST-1206,23,5,21.74
+REST-1010,24,5,20.83
+REST-1303,26,5,19.23
+REST-1127,21,4,19.05
+REST-1172,24,4,16.67
+Top five: 23/118 = 19.49%
+Problem 2: category,available,average,min,max
+main,3374,19.01,12.01,26.00
+dessert,1033,8.93,6.01,12.00
+starter,1444,8.50,5.50,11.50
+drink,1039,4.45,2.50,6.50
+Reconciliation: PASS

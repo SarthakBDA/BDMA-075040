@@ -1,0 +1,80 @@
+[
+  {
+    "_id": "M001",
+    "date": "2026-01-10",
+    "teams": {
+      "home": "Falcons",
+      "away": "Titans"
+    },
+    "venue": {
+      "name": "Central Oval",
+      "city": "Delhi"
+    },
+    "format": "T20"
+  },
+  {
+    "_id": "M002",
+    "date": "2026-01-12",
+    "teams": {
+      "home": "Royals",
+      "away": "Warriors"
+    },
+    "venue": {
+      "name": "Riverside Ground",
+      "city": "Delhi"
+    },
+    "format": "T20"
+  },
+  {
+    "_id": "M003",
+    "date": "2026-01-14",
+    "teams": {
+      "home": "Falcons",
+      "away": "Royals"
+    },
+    "venue": {
+      "name": "Central Oval",
+      "city": "Delhi"
+    },
+    "format": " t20 "
+  },
+  {
+    "_id": "M004",
+    "date": "2026-01-16",
+    "teams": {
+      "home": "Titans",
+      "away": "Warriors"
+    },
+    "venue": {
+      "name": "Riverside Ground",
+      "city": "Delhi"
+    },
+    "format": "T20"
+  },
+  {
+    "_id": "M005",
+    "date": "2026-01-18",
+    "teams": {
+      "home": "Falcons",
+      "away": "Warriors"
+    },
+    "venue": {
+      "name": "Central Oval",
+      "city": "Delhi"
+    },
+    "format": "T20"
+  },
+  {
+    "_id": "M006",
+    "date": "2026-01-20",
+    "teams": {
+      "home": "Titans",
+      "away": "Royals"
+    },
+    "venue": {
+      "name": "Riverside Ground",
+      "city": "Delhi"
+    },
+    "format": "T20"
+  }
+]

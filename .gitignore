@@ -1,0 +1,8 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store
+
+# External dataset; redistribution licence not yet confirmed
+assignment2/data/restaurant_menu_items.jsonl

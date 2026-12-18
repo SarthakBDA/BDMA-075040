@@ -1,0 +1,122 @@
+[
+  {
+    "_id": "P001",
+    "name": "Player 01",
+    "team": "Falcons",
+    "role": "Opener",
+    "profile": {
+      "batting_hand": "right",
+      "age": "22"
+    }
+  },
+  {
+    "_id": "P002",
+    "name": "Player 02",
+    "team": "Falcons",
+    "role": "middle order",
+    "profile": {
+      "batting_hand": "left",
+      "age": 23
+    }
+  },
+  {
+    "_id": "P003",
+    "name": "Player 03",
+    "team": "Falcons",
+    "role": "all-rounder",
+    "profile": {
+      "batting_hand": "right",
+      "age": 24
+    }
+  },
+  {
+    "_id": "P004",
+    "name": "Player 04",
+    "team": "Titans",
+    "role": "opener",
+    "profile": {
+      "batting_hand": "left",
+      "age": 25
+    }
+  },
+  {
+    "_id": "P005",
+    "name": "Player 05",
+    "team": "Titans",
+    "role": "Middle order",
+    "profile": {
+      "batting_hand": "right",
+      "age": 26
+    }
+  },
+  {
+    "_id": "P006",
+    "name": "Player 06",
+    "team": "Titans",
+    "role": "all-rounder",
+    "profile": {
+      "batting_hand": "left",
+      "age": 27
+    }
+  },
+  {
+    "_id": "P007",
+    "name": "Player 07",
+    "team": "Royals",
+    "role": "opener",
+    "profile": {
+      "batting_hand": "right",
+      "age": 28
+    }
+  },
+  {
+    "_id": "P008",
+    "name": "Player 08",
+    "team": "Royals",
+    "role": "middle order",
+    "profile": {
+      "batting_hand": "left",
+      "age": 22
+    }
+  },
+  {
+    "_id": "P009",
+    "name": "Player 09",
+    "team": "Royals",
+    "role": "All-rounder",
+    "profile": {
+      "batting_hand": "right",
+      "age": 23
+    }
+  },
+  {
+    "_id": "P010",
+    "name": "Player 10",
+    "team": "Warriors",
+    "role": "opener",
+    "profile": {
+      "batting_hand": "left",
+      "age": 24
+    }
+  },
+  {
+    "_id": "P011",
+    "name": "Player 11",
+    "team": "Warriors",
+    "role": "middle order",
+    "profile": {
+      "batting_hand": "right",
+      "age": 25
+    }
+  },
+  {
+    "_id": "P012",
+    "name": "Player 12",
+    "team": "Warriors",
+    "role": "all-rounder",
+    "profile": {
+      "batting_hand": "left",
+      "age": 26
+    }
+  }
+]
