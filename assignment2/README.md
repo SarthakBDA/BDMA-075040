@@ -2,8 +2,6 @@
 
 **Sarthak | Roll number: 075040**
 
-[One-page report (Word)](One_Pager.docx)
-
 ## Dataset and quality
 
 The restaurant menu dataset contains 7,344 listings across 306 restaurants, with 6,890 available and 454 unavailable (6.18%). A listing is one menu item at one restaurant, not a sale or a customer order. The source is the student-supplied Kaggle file `restaurant_menu_items.jsonl`; its exact dataset URL, licence, currency and snapshot date remain unconfirmed. This is distinct from Assignment 1's synthetic cricket database.
@@ -76,6 +74,6 @@ python3 assignment2/queries/check_source.py assignment2/data/restaurant_menu_ite
 
 ## Conclusion and limitations
 
-The analysis identifies restaurant partners for availability checks and provides separate price reference points for menu categories. A single snapshot cannot establish the duration or cause of availability gaps. The dataset contains no sales, margins, demand or verified currency units. Label inconsistencies require investigation. The source URL, licence and snapshot date require confirmation before claiming provenance or redistributing the original file.
+The analysis identifies restaurant partners for availability checks and provides separate price reference points for menu categories. A single snapshot cannot establish the duration or cause of availability gaps. The dataset contains no sales, margins, demand or verified currency units. 
 
-AI assistance was used for query development, reference calculations and report drafting.
+AI assistants were used to support requirement research, script development, debugging and drafting the report and viva notes. The scripts were executed and outputs captured from local runs. The student is responsible for understanding and defending the work.
