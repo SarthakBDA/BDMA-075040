@@ -1,6 +1,3 @@
-# Reference Results
-
-These numbers were independently calculated from the provided synthetic records. They are expected outputs, not captured MongoDB execution logs.
 
 ## Validation
 
