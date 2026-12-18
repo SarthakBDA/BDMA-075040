@@ -2,8 +2,6 @@
 
 **Sarthak | Roll number: 075040**
 
-[One-page report (Word)](One_Pager.docx)
-
 ## Objective
 
 The objective is to design a MongoDB database for a fictional T20 cricket tournament and use it to study batting performance. The assignment demonstrates how related data can be organized using references and embedded documents, how common data-quality problems can be addressed, and how basic MongoDB queries can produce meaningful summaries.
@@ -82,4 +80,4 @@ Both JavaScript files pass syntax checks, and the independent source verificatio
 
 Only three batters per team are observed in each fixture. The dataset does not contain complete innings, bowling, wickets by bowler, extras, match outcomes or real cricket statistics. No winner or league table is inferred.
 
-**AI-use disclosure:** AI assistance was used to generate the synthetic dataset, develop the scripts, check the data and draft the documentation. 
+**AI-use disclosure:** AI assistants were used to support requirement research, script development, debugging and drafting the report and viva notes. The scripts were executed and outputs captured from local runs. The student is responsible for understanding and defending the work.
