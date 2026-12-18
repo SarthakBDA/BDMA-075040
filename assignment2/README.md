@@ -18,7 +18,7 @@ The restaurant menu dataset contains 7,344 listings across 306 restaurants, with
 
 No missing/null required fields, invalid field types, duplicate IDs, duplicate restaurant–item pairs or non-positive prices were identified. Of 26 distinct item names, 17 appear in multiple categories and all 26 vary in vegetarian labels across restaurants. Such variation flags possible catalogue inconsistencies, but does not prove incorrect labels. No records were deleted or relabelled. Restaurant IDs logically link to restaurant data; external referential integrity was not tested.
 
-[Dataset provenance and checksum](data/README.md) · [Independent quality checks and outputs](results/source_check_output.txt)
+[Data dictionary](docs/DATA_DICTIONARY.md) · [Data quality report](docs/DATA_QUALITY.md) · [Dataset provenance and checksum](data/README.md)
 
 ## Problem 1 — Which restaurants have the greatest menu availability gaps?
 
@@ -57,6 +57,8 @@ Mains have the highest mean listed price and drinks the lowest. Category-specifi
 
 ## Validation and evidence
 
+[Detailed analysis report](docs/ANALYSIS_REPORT.md) · [Reference output tables and verification](results/) · [Availability distribution pipeline](queries/03_availability_distribution.json)
+
 - 6,890 available + 454 unavailable = 7,344 listings.
 - 3,374 + 1,033 + 1,444 + 1,039 = 6,890 available listings.
 - Restaurant-level listing and unavailable counts reconcile to the source totals.
@@ -65,7 +67,7 @@ Mains have the highest mean listed price and drinks the lowest. Category-specifi
 
 ## Reproducing the analysis
 
-Import the original JSONL file into the `restaurant_menu_items` collection of a separate MongoDB database, for example `bdma075040_assignment2_menu`, using Compass's JSON import. Execute the JSON arrays in the collection's Aggregations text editor or run the complete script in mongosh:
+The existing menu_raw.csv file is empty and does not contain the original dataset. Import the original authorized JSONL file into the `restaurant_menu_items` collection of a separate MongoDB database, for example `bdma075040_assignment2_menu`, using Compass's JSON import. If an existing collection is named menu_raw, adjust the collection name in run_all.js; the individual aggregation pipelines can be used directly on that collection. Execute the JSON arrays in the collection's Aggregations text editor or run the complete script in mongosh:
 
 ```bash
 mongosh "$MONGODB_URI" --eval 'db = db.getSiblingDB("bdma075040_assignment2_menu"); load("assignment2/queries/run_all.js")'
@@ -76,4 +78,4 @@ python3 assignment2/queries/check_source.py assignment2/data/restaurant_menu_ite
 
 The analysis identifies restaurant partners for availability checks and provides separate price reference points for menu categories. A single snapshot cannot establish the duration or cause of availability gaps. The dataset contains no sales, margins, demand or verified currency units. 
 
-AI assistants were used to support requirement research, script development, debugging and drafting the report and viva notes. The scripts were executed and outputs captured from local runs. The student is responsible for understanding and defending the work.
+AI assistants were used to support requirement research, script development, debugging and drafting the report and viva notes. The independent Python checks were executed and their outputs retained; MongoDB console captures have not been independently verified. The student is responsible for understanding and defending the work.

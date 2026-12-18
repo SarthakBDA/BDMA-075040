@@ -51,7 +51,7 @@ Reconciliation: **40 raw = 36 accepted + 4 rejected**. Clean reference snapshots
 
 Player 07 was the top run scorer and also had a strike rate of 155.37 runs per 100 balls in the sampled appearances. Royals recorded 315 aggregate runs. These figures describe only the synthetic observations, not actual team totals or match winners.
 
-[Full reference results](results/EXPECTED_RESULTS.md)
+[Detailed analysis report](docs/ANALYSIS_REPORT.md) · [Full reference results](results/EXPECTED_RESULTS.md) · [Independent source verification](results/source_check_output.txt)
 
 ## Running the assignment
 
@@ -74,10 +74,10 @@ To independently check the raw data and reference snapshots without MongoDB:
 python3 assignment1/scripts/check_source.py
 ```
 
-Both JavaScript files pass syntax checks, and the independent source verification passes. Live MongoDB execution has not been performed in this environment; the results are reference calculations, not database console captures. The reference calculations are provided for comparison with the MongoDB console results.
+Both JavaScript files pass syntax checks, and the independent source verification passes. The included source-check log is from independent Python verification. The numerical reference tables are not MongoDB console captures; actual MongoDB execution evidence is separate.
 
 ## Limitations
 
 Only three batters per team are observed in each fixture. The dataset does not contain complete innings, bowling, wickets by bowler, extras, match outcomes or real cricket statistics. No winner or league table is inferred.
 
-**AI-use disclosure:** AI assistants were used to support requirement research, script development, debugging and drafting the report and viva notes. The scripts were executed and outputs captured from local runs. The student is responsible for understanding and defending the work.
+**AI-use disclosure:** AI assistants were used to support requirement research, script development, debugging and drafting the report and viva notes. The independent Python checks were executed and their outputs retained; MongoDB console captures have not been independently verified. The student is responsible for understanding and defending the work.

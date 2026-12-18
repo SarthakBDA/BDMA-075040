@@ -1,0 +1,28 @@
+[
+  {
+    "$group": {
+      "_id": "$is_available",
+      "count": {
+        "$sum": 1
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "availability": {
+        "$cond": [
+          "$_id",
+          "Available",
+          "Unavailable"
+        ]
+      },
+      "count": 1
+    }
+  },
+  {
+    "$sort": {
+      "count": -1
+    }
+  }
+]
