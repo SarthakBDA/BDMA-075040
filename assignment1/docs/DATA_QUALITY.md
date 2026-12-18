@@ -26,4 +26,4 @@ The setup script checks player and match identifiers, player membership in a fix
 
 The query script checks reconciliation, data types, relationship integrity and whether each batter's team participated in the fixture. The independent Python check reconciles records, compares the reference clean snapshots, verifies each match has six observations and reproduces summary calculations.
 
-The source-level checks pass; database-side validation should be executed after connecting to MongoDB.
+
