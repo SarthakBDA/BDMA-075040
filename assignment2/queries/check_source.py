@@ -1,4 +1,4 @@
-"""Independently check the external JSONL dataset and reproduce the two analyses."""
+
 import collections
 import decimal
 import hashlib
