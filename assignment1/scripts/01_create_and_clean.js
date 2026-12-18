@@ -1,5 +1,5 @@
 // Assignment 1 | Sarthak | 075040
-// Self-contained MongoDB setup and cleaning. No credentials are included.
+
 (() => {
   const cricket = db.getSiblingDB("bdma075040_assignment1_cricket");
   const collectionNames = ["raw_players","raw_matches","raw_batting","players","matches","batting","batting_quarantine"];
