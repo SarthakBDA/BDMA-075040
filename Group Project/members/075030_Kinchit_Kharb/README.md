@@ -1,7 +1,5 @@
 # Kinchit Kharb (075030): Courier Delivery and Restaurant Rating vs Revenue
 
-_Individual part of the Group Project (originally submitted as Assignment 2)._
-
 
 **Name:** Kinchit Kharb
 **Roll No.:** 075030
