@@ -1,7 +1,5 @@
 # Presentation plan: 12 minutes + 5 minutes Q&A
 
-Rule from the brief: every student explains **their own statement** and the **shared group conclusion**. The speaking order below is a suggestion; swap the names if you prefer.
-
 ## Timeline
 
 | Time | Who | Content | Slide / screen |
@@ -54,8 +52,3 @@ Rule from the brief: every student explains **their own statement** and the **sh
 | Is the data real? | It shows signs of being synthetic (flat delivery times, templated comments), so the results demonstrate the method |
 | How can we reproduce it? | `SETUP.md`: import the six collections, run the scripts (each prints OK/FAIL checks), rebuild the charts from the listed pipelines |
 
-## Before the presentation
-
-- Open each dashboard link once; make sure public access is on.
-- Replace the approximate numbers of Abhinav and Harshita with the exact output of their `run_all.js`.
-- Each member practises their own 90 seconds and the group's conclusion sentence: *"Most orders succeed; the losses sit in a few restaurants, in the middle of the order timeline and in cancellations whose cause we do not record."*
